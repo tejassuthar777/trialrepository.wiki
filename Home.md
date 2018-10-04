@@ -56,9 +56,7 @@ On the home page, blue swan grading shows weekly highlights as the first section
 
 ![4](https://lh3.googleusercontent.com/riCFeoPEPXYX3uw8dcxq7X5BPv4QpPbcFO0-O-EDecm3UxGLNJFP6mN6WeuGQlq1FmJJmaXiCW66nDGS6A4xpWUUF5LppsyP-40N-vUY73ZDjzIhDEyzLNZfcepO04uJzusEwO7bFqbRYn8JGVOo46W1oHfIkAAu4U_q5wdLUWRssEmx_x3kC3GTkP7_ypcQUAVom8tHkV0VaZJ72KW9S6k7ayppZzJ4KkmsJV3V_mqwTyyJU3Zgo_cc0n_qa0Qz63_foVve_NlJWYITvX747TrQjnh2GR8H88ei-coPjK6O4c6RKRRnblW1Notd9TYIu08qidVzdTyH3V1JEDDgCEtXVl4sw_P_LiD_alaXLv3uqMfkst2Et-qIhwQo-zmPIU0USM-hIwM7S2MpDs29GRGaeg2JdTX36t_w0QM0U_xqxEyIkj-GkMEserIkNtlIJXGiX0yOVic1WAD2s_huCPS10_t3HhG8JUwU-P7momVjSIVJ-PjqTlVe9MmcIcYj6PtmLgX2QTJm2jIcGl8PwAZgi2XH1bwrWqrtmWZJZ3Cq5uBCDs4hjHWv6qGUZNmEUKDuvmKWX4sy10cb9c4Iz25KWQynU-iaZJ5DAq3ZoJtsDl5lEHavQbn0IMT7OQk=w1156-h657-no)
 
-5. **Weekly Highlights:** weekly highlights give major insights into an overall market situation of all assets based on recent week’s data analysis.
-
-![5](https://lh3.googleusercontent.com/AsKRbV2-6fF2CG1A2U7o6xVlMwrpnYVyopSUqKCJszIqitbfCUNtyY7e-0mcKJQE__4kO9s6QsJKeVjIJ8EoLVwhE807NR-prxunEfypqCnEtp1y6VWMMXyr8-lGPB8kr8KbhUotelEzq-R5lO9L-KXGkU_rDNn3yhBUnk40GBmEUHl5UZpJZz0-_0HjUrlK3yoCglZJx-ldb-xETbcGyx_0on58WsmoEO0RxFM_Zwcir4D3wyjfZ-tUY5ZzKb2qmcagM0UkmVNVf0Zq7dMDqim9dDBkwRuh7RZegBIHBjNrE7guR-B3Nmf6qeeKBxNjGV_GnOlMLOs4JQJzXWRzKdQWxCxVVqZwSxmfqQ17-WUEf85tKin8oj66MCRsVEoVm6rpDNCBRqNz0wtwQHcSzdusylqUL6uHos8fg12mhjcoDhSbRpmD0NjMuJum0SsKElW1fjHF1wyLD5tTZqHnvRFINXzOlz7aISawO9AkBSQreuSX6JMDfiYY9vJ-NFVR5XTet3TXDudKyQAPxIHa_mQpTQL-5fqijpSdjtutFBOrHSRhjA9JGerT0bndz1hW35XYkA1zoe1r65VAIGHYFQWC-Y65vzkMUnTaYBKqt1Rdr0c1Zi60xdUAMUOy6JA=w1518-h674-no)
+5. **Weekly Highlights:** weekly highlights give major insights into an overall market situation of all assets based on recent week’s data analysis. It contains three major features such as Grade allocation, Top Gainers, Market Domiance.
 
 6. **Grade Allocation:** The number of assets allocated in each quintile based on recent data is shown here. Clicking on particular grade class will show a detailed weekly grading of respective class assets in weekly grading section.
 
@@ -75,13 +73,27 @@ On the home page, blue swan grading shows weekly highlights as the first section
 ### Weekly Grading: 
 Weekly grading shows an overview of the latest status of assets in different factors such as Market, Development, Sentiment, Community.
 
-1. **Search:** On the right corner in Weekly Grading section, a user can easily search any particular asset.
-2. **Sorting grade segments:** From the drop-down menu just beside search bar, a user can easily select asset grade. After seleting asset grade, the weekly grading will be shown only for selected asset group.
-3. **Sort by Grade:** By clicking on the first column Grade, a user can sort all shown assets in Ascending or descending order. If user has already filtered one grade group from the top right corner. The sorting will be according to the next column. Clicking on the grade of the asset (blue square), a user can jump to asset’s overview page for more detailed analysis.
-4. **Sort by 7 Days:** Clicking on the second column ‘7 days’, user can sort all the current assets according to the gain/loss in past 7 days. Clicking on the numeric figure of the asset (7 days delta), a user can jump to asset’s overview page for more detailed analysis.
-5. **Sort by Name:** Clicking on the third column ‘NAME’, a user can sort all assets according to their ticker initials in ascending/descending order. Clicking on the name of the asset (e.g. BTC), a user can jump to asset’s overview page for more detailed analysis.
-6. **Price and Market cap:** The fourth and fifth columns show the current weighted average market price (USD) and total market cap (USD) respectively.
-7. **Power FIltering:** The four major components of grading are shown in columns 6 to 9 (Market, Development, Sentiment, Community). The user can classify assets based on particular components using power filtering.
+![weekly grading](https://lh3.googleusercontent.com/ihsAmRrL0yKaHHBdriVrFVX_4WKmeVUifnp8G6KwBwvxiJ6lkp3dI1e7Ine2Ud6hqcV5RP_Og0PbrDXC7dk7uvXikv56NbOsbdhAXB-T-7cTGyFG9qpRrH9dUgL3X8GJBEt8oUG9LGpdo3xgop5RyYFAeQvbnqaWDNuCM7XluWS-purRuY8_m1sxrSpV112JhD5k4LPv-9SyV8U6v2-66htpNHvC49LI1T4apaLwZqurdyTBUXgcZiREl7mbjNiM_GIx8qagBCrZKabVU9026huW6HZefRagSQiPQqgSPM9L3-_fYJH9BhRRFLuB922P3LsKkNkLikLzTsCwgmzQIKXu3FFLE-NsP6v-646IXZNK7Fvro5o6QLCCfi5bTYYYIO8RY1CQgbRr2K7Uefb2It45yuWqzerdw1Zvfx2ZlfeiQBQ8UPjr1w1cau4AIXIHUI-SGvnR8kzbkjgGXQiDg-r8r4z_mKNQRkapTALVUDEtZE-hFy7tHQDY1o-N9pPyWzRKN6VDuxZUUmKf0zIV1RtiiLA6JZqLemHTjQ9x3RAL_bMBfnWGtmjUbt_gNesUpQlo9g8NYzIijuUzjlx6tD4e0vPF6L5cAFPtVr_q5lNP82lU5GaE3jvwEY5A1V0=w1518-h674-no)
+
+9. **Search:** On the right corner in Weekly Grading section, a user can easily search any particular asset.
+
+![9](https://lh3.googleusercontent.com/eP01acUwC23Qfn-P31txxNRpq0aGdHdAROlvFcAvcGOGIxaH0ZlZDVJrle34vajzyniScje_PdQ_mcn3GoWSyztpjOIWGMQJGLzMIf_Ki3hk5ICU2oXJpdBQldvTcYLDvQR0jVij4KdSj80DFOkTMAthMuWnvfcv307Ych_5nQOptOW4mBUF9l9wKVw7RFttxpkn9LbfvM9rHtJL79o3NXCwcQ40KEsZsLf8e8RKtRXZYvIo2wg3nU3yuD5pfo9__0TCNQ5Dw2avNpuzUNWD2STtwjVp_f3PElEG5duI1H2htaQE77aL8FIULRV4BJLYc9kfCHBkyspJHA8NF3q2a5G-tcNAj9JVuJR4GMNEW-5wUANp9qXbs719wH2YLsTE2ebtYatV7dIlhEzAHg7phFpQA7xSvLDSNtORDrvoVO0G8WhCFAJTlY-1yeiVnumSgeJHv2L0SfDjyP6oUu2z7AfcvyFHZQMlqvEpF76OOpYLkVAecb5yfbIA63DBu3tUqnrGO9CjODCPXchDX33eXlgxe4qHUxeIipGnCEAEjDljSQghBvKIBC3b_sMPGwJ1KeXw8BmDZ4_HqeHm0Y7cFamiNs0mOkgauj1IGmPZo1GFIPH17egDmmmO8rpKRWE=w579-h177-no)
+
+10. **Power Sort:** From the drop-down menu just beside search bar, a user can easily select asset grade. After seleting asset grade, the weekly grading will be shown only for selected asset group.
+
+![10](https://lh3.googleusercontent.com/NnukCm-ThEgPXelrXfmk3mtFk_eQ3KiiL2s3v6pfkEbSJMHJ0SODdNxeATP6oz92sX6_upND3nyrKIdwryeT4ufB5q-dw8nAOI9RKERbd1P_OKw5Hqyw2b_qjY_DC-plNVKDxd0RSgQRsVkevN5e49b3obsyxMnaMbdYJexduFjumeQr_VEO4XYsBKHL3_xLaT7tuuzJ5gAFCrX5UQBmvNIaD5npCY9XWgXe26WaogH_SY2mGr3S_uqwQy9Qy5bYzNB78R9HdTJlz0boZgyM9_kukped1YOOAPncnVgGGHYhdY02GloLrhQtyhgbLxvq0-9siVPY_JMfMUTH_XG4DJep2gRAhuozmcX69q-BtRqNpJ59LBzhE75Czt5BDMoxtPVCKDdgIxW9k6vfjdX7ddm__DbIADJnHZURfUN6jn2DF6SPIbbanOGsH6Id_TJPMcVNMYkIR-RbFiPLo2FJNfVpNY-gnvpGUdtIPI1m_wGehhjn8PfUVS59ihCMnj6_pVBOqN0ibcGID0LvF8mLFwu8qD0is8vbDclROgCJItPMtV5Kpq7MnBKRSa8BqdC51nhZmrbX-puVVtadA4BzKh-0QtDtLA4EhjJumXIU0B2_ANNbebgPgmeSWola1Sw=w544-h293-no)
+
+11. **Sort by Grade:** By clicking on the first column Grade, a user can sort all shown assets in Ascending or descending order. If user has already filtered one grade group from the top right corner. The sorting will be according to the next column. Clicking on the grade of the asset (blue square), a user can jump to asset’s overview page for more detailed analysis.
+
+![11](https://lh3.googleusercontent.com/zcJEkbQE3MOh7fdosheTmcFFZ1cId4fNuTBYBvuXtHakIgQLlc37IixhO4Fv8kE0TPjIqVLJqEFokHUpPeka6xcHlxGBbFCH8brm2KctdiPSE_e9g11T33Wx8RVkbvf7BaSILY_7oci33WIywWptlSJl8OlBz1W7hJxMc8vZjMzZyta438GrFZiy9aGjqOV2hRg8cF4f4oxYB6-NISoXknxfOUTV8OenHLgThXW37NxKf-Qs1xFJP5-x8VDi15WwxS72WVPb6HaJYjWEh1GLqZYONP2fFSDb8jAKXVtKt3hfXfFFBd0I4fXlUSiFBuJc6zOcIUzW9Q1rhDkpC7ID3WuROYiIn6wWexi5800QNFhZUBrVMZcQgFgEqU_MI7TcEOpfJLRS7p8cEHOpJDb3wVjTOsddJeubZ9PyKMtL754rZ75ZFcsS2BveKCfzWdaebuaU4ZiBD_CaEbQ_yoLhmbDgcUxfhAAm47YHxWl2VAagmOJggHQy9pbjdgWid_0Zr5ZR6cB4fgK8YOLuiXjbXwt4l1oEnFZZWzK4emhVzTQkqvHG6U7ULxjqHOzlVSt6qPk4MBgPe1IOiaGuzMuHZ55ryVCVJkpelYT_YGt3H5d8J3SfljIkw85nQhfZmVA=w624-h382-no)
+
+12. **Sort by 7 Days:** Clicking on the second column ‘7 days’, user can sort all the current assets according to the gain/loss in past 7 days. Clicking on the numeric figure of the asset (7 days delta), a user can jump to asset’s overview page for more detailed analysis.
+
+
+
+13. **Sort by Name:** Clicking on the third column ‘NAME’, a user can sort all assets according to their ticker initials in ascending/descending order. Clicking on the name of the asset (e.g. BTC), a user can jump to asset’s overview page for more detailed analysis.
+14. **Price and Market cap:** The fourth and fifth columns show the current weighted average market price (USD) and total market cap (USD) respectively.
+15. **Power FIltering:** The four major components of grading are shown in columns 6 to 9 (Market, Development, Sentiment, Community). The user can classify assets based on particular components using power filtering.
 As shown above, the user can turn off one factor (e.g. Market) and will get asset grading based on remaining factors. The effect can be seen in column 2 (7 DAYS).
 In case of all the factors are turned off, assets will be shown as usual with rating value 0.00 in the second column (e.g. 7 days).
 
